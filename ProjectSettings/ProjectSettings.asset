@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!129 &1
+PlayerSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 26
+  productGUID: 5e4ccdf45b4e4475b93f0f0dba0fa001
+  companyName: tuanvimanh15-droid
+  productName: XIMULATOR
+  defaultScreenWidth: 1280
+  defaultScreenHeight: 720
+  defaultScreenWidthWeb: 960
+  defaultScreenHeightWeb: 600
+  m_SplashScreenBackgroundColor: {r: 0.09803922, g: 0.14509805, b: 0.21176471, a: 1}
+  m_ShowUnitySplashScreen: 1
+  m_ShowUnitySplashLogo: 1
+  fullscreenMode: 1
+  visibleInBackground: 1
+  allowFullscreenSwitch: 1
+  runInBackground: 1
+  colorSpace: 1
+  apiCompatibilityLevel: 6
+--- !u!159 &2
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/MainScene.unity
+    guid: 22222222222222222222222222222222
+  m_configObjects: {}
