@@ -23,3 +23,7 @@ Thumbs.db
 /Build/
 *.exe
 *.log
+# Unity caches
+UserSettings/
+MemoryCaptures/
+Assets/**/*.cs.meta~
